@@ -50,6 +50,7 @@ In practice, a small residual voltage is observed at the null position due to ca
 *[ Insert the LVDT construction / circuit diagram here ]*
 
 **Figure 1:** LVDT – construction and circuit diagram
+<img width="1280" height="880" alt="WhatsApp Image 2026-12-05 at 11 06 55 PM" src="https://github.com/user-attachments/assets/e3f1e50e-c7a8-4917-bc7e-64e14667fbc7" />
 
 ## SIMULATION USING VIRTUAL LAB
 
@@ -60,12 +61,14 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 *[ Paste the Virtual Lab screenshot – positive displacement ]*
 
 **Figure 2:** Virtual Lab – positive displacement of core
+<img width="1346" height="861" alt="ex -6 (2)" src="https://github.com/user-attachments/assets/dd46e689-1d5e-49c0-aa44-df9d64c3867d" />
 
 ### B. Negative displacement of core
 
 *[ Paste the Virtual Lab screenshot – negative displacement ]*
 
 **Figure 3:** Virtual Lab – negative displacement of core
+<img width="1362" height="867" alt="ex -6 (3)" src="https://github.com/user-attachments/assets/bd2f31c2-34e0-4a4d-a89d-7b596fe854f7" />
 
 ## OBSERVATION TABLE
 
@@ -107,8 +110,10 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 - **Sensitivity S = ΔVo / Δx (V/mm)**
 
 ΔVo – change in output voltage; Δx – corresponding change in core displacement.
+<img width="947" height="1280" alt="WhatsApp Image 2026-12-05 at 11 04 51 PM" src="https://github.com/user-attachments/assets/44f2d065-95c9-4346-9658-aa1d1c251a48" />
 
 ## MODEL GRAPH
+<img width="912" height="1280" alt="WhatsApp Image 2026-12-05 at 11 03 22 PM" src="https://github.com/user-attachments/assets/3154a039-eb52-4c62-8b47-e48257e267e5" />
 
 ### Displacement vs output voltage (positive and negative directions)
 
