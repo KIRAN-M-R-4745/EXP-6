@@ -71,39 +71,7 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 <img width="1362" height="867" alt="ex -6 (3)" src="https://github.com/user-attachments/assets/bd2f31c2-34e0-4a4d-a89d-7b596fe854f7" />
 
 ## OBSERVATION TABLE
-
-
-**Input voltage Vin = 7 V     Frequency f = 1000 Hz     Null voltage = 0 V**
-
-### A. Positive displacement of core
-
-| S. No. | Displacement x (mm) | Output voltage Vo (V) |
-|:---:|:---:|:---:|
-| 1 | 0.5 | 0.22 |
-| 2 | 1.0 | 0.44 |
-| 3 | 1.5 | 0.66 |
-| 4 | 2.0 | 0.88 |
-| 5 | 2.5 | 1.10 |
-| 6 | 3.0 | 1.32 |
-| 7 | 3.5 | 1.54 |
-| 8 | 4.0 | 1.76 |
-| 9 | 4.5 | 1.98 |
-| 10 | 5.0 | 2.20 |
-
-### B. Negative displacement of core
-
-| S. No. | Displacement x (mm) | Output voltage Vo (V) |
-|:---:|:---:|:---:|
-| 1 | -0.5 | -0.22 |
-| 2 | -1.0 | -0.44 |
-| 3 | -1.5 | -0.66 |
-| 4 | -2.0 | -0.88 |
-| 5 | -2.5 | -1.10 |
-| 6 | -3.0 | -1.32 |
-| 7 | -3.5 | -1.54 |
-| 8 | -4.0 | -1.76 |
-| 9 | -4.5 | -1.98 |
-| 10 | -5.0 | -2.20 |
+<img width="1280" height="598" alt="WhatsApp Image 2026-12-05 at 11 16 35 PM" src="https://github.com/user-attachments/assets/8849bec0-d25d-4c80-ac82-9da77fa13502" />
 
 ## FORMULA
 
