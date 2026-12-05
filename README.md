@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | KIRAN| **Reg. No.:** |26016835 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |5/12/2026 | **Batch / Section:** |26ODJ102 |
 
 ---
 
@@ -113,14 +113,13 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 <img width="947" height="1280" alt="WhatsApp Image 2026-12-05 at 11 04 51 PM" src="https://github.com/user-attachments/assets/44f2d065-95c9-4346-9658-aa1d1c251a48" />
 
 ## MODEL GRAPH
-<img width="912" height="1280" alt="WhatsApp Image 2026-12-05 at 11 03 22 PM" src="https://github.com/user-attachments/assets/3154a039-eb52-4c62-8b47-e48257e267e5" />
 
 ### Displacement vs output voltage (positive and negative directions)
 
 *[ Paste / draw the displacement vs output voltage graph here ]*
 
 **Figure 4:** LVDT characteristics
-
+<img width="912" height="1280" alt="WhatsApp Image 2026-12-05 at 11 03 22 PM" src="https://github.com/user-attachments/assets/3154a039-eb52-4c62-8b47-e48257e267e5" />
 ## RESULT
 
 Thus, the characteristics of the LVDT were obtained using the Virtual Lab. The output voltage varies linearly with the displacement of the core in both positive and negative directions over a limited range, with a small residual voltage at the null position.
